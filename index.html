@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lava Boy Grammar Quest — dengan Pintu Keluar</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="gameCanvas" width="900" height="500"></canvas>
+
+    <!-- Popup pertanyaan -->
+    <div id="questionPopup" class="hidden">
+      <div class="popup-content">
+        <h2>Grammar Question</h2>
+        <p id="questionText"></p>
+        <div id="options"></div>
+      </div>
+    </div>
+
+    <!-- Popup Game Over -->
+    <div id="gameOverPopup" class="hidden">
+      <div class="popup-content">
+        <h2>Game Over!</h2>
+        <p>Kamu kehabisan nyawa.</p>
+        <button id="restartBtn">Restart</button>
+      </div>
+    </div>
+
+    <!-- Popup Win -->
+    <div id="winPopup" class="hidden">
+      <div class="popup-content">
+        <h2>Congratulations!</h2>
+        <p>Kamu berhasil keluar dari labirin.</p>
+        <button id="restartWinBtn">Play Again</button>
+      </div>
+    </div>
+
+    <script src="animation.js"></script>
+  </body>
+</html>

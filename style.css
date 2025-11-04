@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #2b251e;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+canvas {
+  background: #3e352b;
+  display: block;
+  margin: 20px auto;
+  border: 3px solid #000;
+}
+
+/* popups */
+#questionPopup,
+#gameOverPopup,
+#winPopup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.popup-content {
+  background: white;
+  color: #111;
+  padding: 20px;
+  border-radius: 10px;
+  width: 420px;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  margin: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+button:hover {
+  background: #357abd;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+#options button {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+}
